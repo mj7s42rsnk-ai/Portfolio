@@ -1,0 +1,110 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef4fb;
+    margin:0%;
+}
+
+section {
+    background-color:white;
+    padding:20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+header,footer {
+    background-color: #1f4e79;
+    color:white;
+    text-align: center;
+    padding: 20px;
+}
+h2{
+    border-bottom: 2px solid #1f4e79;
+
+}
+h2,h3 {
+    color:#1f4e79;
+}
+
+h3{
+    text-align: center;
+}
+
+nav{
+    background-color:#163756;
+    text-align: center;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration: none;
+    font-weight: bold;
+    margin:15px;
+}
+
+nav a:hover {
+    color:aquamarine;
+}
+
+main {
+    width: 800px;
+    margin: auto;
+}
+
+
+table{
+    width: 100%;
+    border-radius: 5px;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+}
+
+th,td {
+    padding:10px;
+    text-align: left;
+
+}
+
+th{
+    background-color: #eef4fb;
+    color:#1f4e79;
+}
+
+section a{
+    color:#1f4e79;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+section a:hover{
+    text-decoration: underline;
+}
+
+.competences, .projets {
+    background-color: #eef4fb;
+    padding:10px;
+    border-radius: 10px;
+    width:70%;
+    margin: auto;
+}
+
+.description {
+    text-align: center;
+}
+ 
+
+button{
+    display:block;
+    font-size: 14px;
+    background-color: #1f4e79;
+    color:white;
+    border:0px;
+    padding:10px;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color:#163756;
+}

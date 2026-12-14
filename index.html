@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="fr">
     <head>
         <meta charset="UTF-8">
-        <title>Mon portfolio</title>
+        <title>Mon portfolio - Nesrine Zougagh</title>
         <link rel="stylesheet" href="style.css">
     </head>
 
@@ -18,17 +18,17 @@
         <nav>
             <a href="#apropos">À propos</a>
             <a href="#formation">Formation</a>
-            <a href="#competence">Compétences</a>
+            <a href="#competences">Compétences</a>
             <a href="#projets">Projets</a>
             <a href="#contact">Contact</a>
         </nav>
 
         <main>
             <section id="apropos">
-                <h2>Je me présente</h2>
+                <h2>À propos de moi</h2>
 
-                <p>Je suis passionée par la logique et le développement informatique, ce portfolio me permet de présenter mon parcours ainsi que mes projets.</p>
-                <p>Mon objectif: Intégrer une L3 MIAGE en apprentissage</p>
+                <p>Je suis passionnée par la logique et le développement informatique, ce portfolio me permet de présenter mon parcours ainsi que mes projets.</p>
+                <p><b>Mon objectif:</b> Intégrer une L3 MIAGE en apprentissage</p>
             </section>
 
             <section id="formation">
@@ -36,9 +36,11 @@
 
                 <table>
                     <thead>
-                        <th>Année</th>
-                        <th>Diplôme / Formation</th>
-                        <th>Établissement</th>
+                        <tr>
+                            <th>Année</th>
+                            <th>Diplôme / Formation</th>
+                            <th>Établissement</th>
+                        </tr>
                     </thead>
                     <tbody>
                         <tr>
@@ -71,55 +73,70 @@
             <section id="competences">
                 <h2>Compétences</h2>
 
-                <h3>Informatique</h3>
-                <ul>
-                    <li>HTM5 - CSS3 - JavaScript</li>
-                    <li>Java</li>
-                    <li>Python</li>
-                </ul>
-                
-                <h3>Outils</h3>
-                <ul>
-                    <li>GitHub</li>
-                    <li>Visual Studio Code</li>
-                </ul>
+                    <div class="competences">
+                        <h3>Informatique</h3>
+                            <ul>
+                                <li>HTML5 - CSS3 - JavaScript</li>
+                                <li>Java</li>
+                                <li>Python</li>
+                            </ul>
+                    </div>
+                    
+                    <div class="competences" style="display:none;">
+                        <h3>Outils</h3>
+                        <ul>
+                            <li>GitHub</li>
+                            <li>Visual Studio Code</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="competences" style="display:none;">
+                        <h3>Mathématiques</h3>
+                        <ul>
+                            <li>Analyse réelle</li>
+                            <li>Statistiques</li>
+                            <li>Algèbre linéaire</li>
+                        </ul>
+                    </div>
 
-                <h3>Mathématiques</h3>
-                <ul>
-                    <li>Analyse réelle</li>
-                    <li>Statistiques</li>
-                    <li>Algèbre linéaire</li>
-                </ul>
+                    <button id="suivantc">Compétences suivantes</button>
+
             </section>
         
             <section id="projets">
                 <h2>Projets</h2>
 
-                <article>
+                <article class="projets">
                     <h3>Jeu d'enquête interactif</h3>
 
-                    <p>J'ai créé un jeu à choix multiples avec interface graphique (Swing). J'ai assuré la gestion des scènes et des interactions du joueur.</p>
+                    <p class="description">J'ai créé un jeu à choix multiples avec interface graphique (Swing). J'ai assuré la gestion des scènes et des interactions du joueur.</p>
                     <p>Technologies: Java, VS Code</p>
                     <a href="https://github.com/mj7s42rsnk-ai/Enquete">Voir le code sur GitHub</a>
                     
                 </article>
 
-                <article>
+                <article class="projets" style="display:none;">
                     <h3>Portfolio</h3>
 
-                    <p>Conception d'un site Web vitrine qui présente mon parcours universitaire, mes compétences et mes projets</p>
+                    <p class="description">Conception d'un site Web vitrine qui présente mon parcours universitaire, mes compétences et mes projets</p>
                     <p>Technologies: HTML5, CSS3, JavaScript, VS Code</p>
-                    <a href="https://github.com/mj7s42rsnk-ai/Enquete">Voir le code sur GitHub</a>
+                    <a href="https://github.com/mj7s42rsnk-ai/Portfolio">Voir le code sur GitHub</a>
                 </article>
+
+                <button id="suivantp">Projet suivant</button>
             </section>
 
-            <section id="Contact">
-                <p>Vous pouvez me contaccter par mail: <a href="mailto:nesrine.zougagh@etu.univ-paris1.fr">nesrine.zougagh@etu.univ-paris1.fr</a></p>
+            <section id="contact">
+                <h2>Contact</h2>
+
+                <p>Vous pouvez me contacter par mail: <a href="mailto:nesrine.zougagh@etu.univ-paris1.fr">nesrine.zougagh@etu.univ-paris1.fr</a></p>
             </section>
         </main>
 
         <footer>
-
+            <p>© 2026 Nesrine Zougagh</p>
         </footer>
+    
+        <script src="script.js"></script>
     </body>
 </html>
